@@ -1,0 +1,55 @@
+Network Scan Report
+Total domains: 1
+
+Domain Details
+
+=== Domain: youtube.com ===
+scan_time: 1773193962.7711291
+ipv4_addresses: [142.251.46.174, 142.251.214.142, 142.250.191.78, 142.250.189.174, 142.250.189.206, 142.251.32.46, 146.112.61.104]
+ipv6_addresses: []
+http_server: ESF
+insecure_http: true
+redirect_to_https: true
+hsts: true
+tls_versions: [TLSv1.0, TLSv1.1, TLSv1.2, TLSv1.3]
+root_ca: GlobalSign nv-sa
+rdns_names: []
+rtt_range: [4.65, 9.917]
+geo_locations: [United States, San Jose, California, United States]
+
+RTT Ranges From Fastest to Slowest
++-------------+------------+------------+
+|   domain    | min_rtt_ms | max_rtt_ms |
++=============+============+============+
+| youtube.com | 4.650      | 9.917      |
++-------------+------------+------------+
+
+Root CA Popularity
++------------------+-------+
+|     root_ca      | count |
++==================+=======+
+| GlobalSign nv-sa | 1     |
++------------------+-------+
+
+Web Server Popularity
++-------------+-------+
+| http_server | count |
++=============+=======+
+| ESF         | 1     |
++-------------+-------+
+
+TLS and Feature Support
++----------------+---------------+
+|    feature     |    percent    |
++================+===============+
+| SSLv2          | 0.00% (0/1)   |
+| SSLv3          | 0.00% (0/1)   |
+| TLSv1.0        | 100.00% (1/1) |
+| TLSv1.1        | 100.00% (1/1) |
+| TLSv1.2        | 100.00% (1/1) |
+| TLSv1.3        | 100.00% (1/1) |
+| plain http     | 100.00% (1/1) |
+| https redirect | 100.00% (1/1) |
+| hsts           | 100.00% (1/1) |
+| ipv6           | 0.00% (0/1)   |
++----------------+---------------+

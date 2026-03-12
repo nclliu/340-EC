@@ -1,0 +1,528 @@
+Network Scan Report
+Total domains: 31
+
+Domain Details
+
+=== Domain: acm.org ===
+scan_time: 1773271246.75573
+ipv4_addresses: [104.17.78.30, 104.17.79.30]
+ipv6_addresses: []
+http_server: cloudflare
+insecure_http: true
+redirect_to_https: true
+hsts: false
+tls_versions: [TLSv1.1, TLSv1.2, TLSv1.3]
+root_ca: DigiCert Inc
+rdns_names: []
+rtt_range: [6.883, 7.786]
+geo_locations: []
+
+=== Domain: amazon.com ===
+scan_time: 1773271072.2024698
+ipv4_addresses: [98.87.170.71, 98.82.161.185, 98.87.170.74]
+ipv6_addresses: []
+http_server: Server
+insecure_http: true
+redirect_to_https: true
+hsts: true
+tls_versions: [TLSv1.0, TLSv1.1, TLSv1.2, TLSv1.3]
+root_ca: VeriSign
+rdns_names: []
+rtt_range: [67.409, 77.487]
+geo_locations: [Ashburn, Virginia, United States]
+
+=== Domain: cra.org ===
+scan_time: 1773271253.4117088
+ipv4_addresses: [54.242.59.162]
+ipv6_addresses: []
+http_server: Pagely-ARES/1.22.2
+insecure_http: true
+redirect_to_https: true
+hsts: false
+tls_versions: [TLSv1.2, TLSv1.3]
+root_ca: Internet Security Research Group
+rdns_names: []
+rtt_range: [73.858, 73.858]
+geo_locations: [Ashburn, Virginia, United States]
+
+=== Domain: ebpf.io ===
+scan_time: 1773271286.8646069
+ipv4_addresses: [172.67.71.235, 104.26.5.27, 104.26.4.27]
+ipv6_addresses: []
+http_server: cloudflare
+insecure_http: true
+redirect_to_https: true
+hsts: true
+tls_versions: [TLSv1.0, TLSv1.1, TLSv1.2, TLSv1.3]
+root_ca: GlobalSign nv-sa
+rdns_names: []
+rtt_range: [6.572, 7.495]
+geo_locations: []
+
+=== Domain: en.wikipedia.org ===
+scan_time: 1773271068.702837
+ipv4_addresses: [198.35.26.96]
+ipv6_addresses: []
+http_server: mw-web.codfw.main-56bbd4b499-8zwtn
+insecure_http: true
+redirect_to_https: true
+hsts: true
+tls_versions: [TLSv1.2, TLSv1.3]
+root_ca: Internet Security Research Group
+rdns_names: []
+rtt_range: [7.479, 7.479]
+geo_locations: [United States]
+
+=== Domain: fandom.com ===
+scan_time: 1773271113.845939
+ipv4_addresses: [172.66.2.166, 162.159.142.170]
+ipv6_addresses: []
+http_server: cloudflare
+insecure_http: true
+redirect_to_https: true
+hsts: true
+tls_versions: [TLSv1.0, TLSv1.1, TLSv1.2, TLSv1.3]
+root_ca: GlobalSign nv-sa
+rdns_names: []
+rtt_range: [7.399, 7.745]
+geo_locations: []
+
+=== Domain: ieee.org ===
+scan_time: 1773271260.447524
+ipv4_addresses: [140.98.193.152]
+ipv6_addresses: []
+http_server: null
+insecure_http: true
+redirect_to_https: true
+hsts: false
+tls_versions: [TLSv1.2, TLSv1.3]
+root_ca: GlobalSign
+rdns_names: []
+rtt_range: [84.12, 84.12]
+geo_locations: [Hoffman, New Jersey, United States]
+
+=== Domain: illinois.edu ===
+scan_time: 1773271236.952778
+ipv4_addresses: [64.236.243.124]
+ipv6_addresses: []
+http_server: nginx/1.28.1
+insecure_http: true
+redirect_to_https: true
+hsts: true
+tls_versions: [TLSv1.2, TLSv1.3]
+root_ca: Comodo CA Limited
+rdns_names: []
+rtt_range: [64.387, 64.387]
+geo_locations: [Chicago, Illinois, United States]
+
+=== Domain: imdb.com ===
+scan_time: 1773271103.9806788
+ipv4_addresses: [44.215.137.99, 98.82.155.134, 98.82.158.179]
+ipv6_addresses: []
+http_server: CloudFront
+insecure_http: true
+redirect_to_https: true
+hsts: false
+tls_versions: [TLSv1.2, TLSv1.3]
+root_ca: Starfield Technologies
+rdns_names: []
+rtt_range: [67.322, 76.665]
+geo_locations: [Ashburn, Virginia, United States]
+
+=== Domain: instagram.com ===
+scan_time: 1773271150.519634
+ipv4_addresses: [157.240.22.174, 57.144.220.34, 57.144.202.34, 31.13.70.174]
+ipv6_addresses: []
+http_server: null
+insecure_http: true
+redirect_to_https: true
+hsts: true
+tls_versions: [TLSv1.0, TLSv1.1, TLSv1.2, TLSv1.3]
+root_ca: DigiCert Inc
+rdns_names: []
+rtt_range: [6.917, 14.365]
+geo_locations: [Santa Clara, California, United States, Ireland, Los Angeles, California, United States]
+
+=== Domain: kellogg.northwestern.edu ===
+scan_time: 1773271212.9726238
+ipv4_addresses: [13.107.226.51, 13.107.253.51, 13.107.213.40, 13.107.246.40]
+ipv6_addresses: []
+http_server: null
+insecure_http: true
+redirect_to_https: true
+hsts: false
+tls_versions: [TLSv1.2, TLSv1.3]
+root_ca: DigiCert Inc
+rdns_names: []
+rtt_range: [23.238, 24.441]
+geo_locations: [United States]
+
+=== Domain: kernel.org ===
+scan_time: 1773271284.301234
+ipv4_addresses: [172.105.4.254]
+ipv6_addresses: []
+http_server: nginx
+insecure_http: true
+redirect_to_https: true
+hsts: true
+tls_versions: [TLSv1.2, TLSv1.3]
+root_ca: Internet Security Research Group
+rdns_names: []
+rtt_range: [64.345, 64.345]
+geo_locations: [Toronto, Ontario, Canada]
+
+=== Domain: lab.senlin.dev ===
+scan_time: 1773271189.27152
+ipv4_addresses: [104.21.60.142, 172.67.197.131]
+ipv6_addresses: []
+http_server: cloudflare
+insecure_http: true
+redirect_to_https: false
+hsts: false
+tls_versions: [TLSv1.0, TLSv1.1, TLSv1.2, TLSv1.3]
+root_ca: GlobalSign nv-sa
+rdns_names: []
+rtt_range: [6.602, 7.65]
+geo_locations: []
+
+=== Domain: lwn.net ===
+scan_time: 1773271267.6203809
+ipv4_addresses: [173.255.236.65]
+ipv6_addresses: []
+http_server: Apache/2.4.62 (CentOS Stream) OpenSSL/3.5.5
+insecure_http: true
+redirect_to_https: true
+hsts: true
+tls_versions: [TLSv1.2, TLSv1.3]
+root_ca: Internet Security Research Group
+rdns_names: []
+rtt_range: [72.655, 72.655]
+geo_locations: [Cedar Knolls, New Jersey, United States]
+
+=== Domain: mccormick.northwestern.edu ===
+scan_time: 1773271203.162983
+ipv4_addresses: [165.124.149.20]
+ipv6_addresses: []
+http_server: Apache/2.4.41 (Ubuntu)
+insecure_http: true
+redirect_to_https: true
+hsts: false
+tls_versions: [TLSv1.2, TLSv1.3]
+root_ca: Comodo CA Limited
+rdns_names: []
+rtt_range: [63.555, 63.555]
+geo_locations: [Villa Park, Illinois, United States]
+
+=== Domain: networks.cs.northwestern.edu ===
+scan_time: 1773271195.545067
+ipv4_addresses: [165.124.184.154]
+ipv6_addresses: []
+http_server: Caddy
+insecure_http: true
+redirect_to_https: false
+hsts: false
+tls_versions: [TLSv1.2, TLSv1.3]
+root_ca: Internet Security Research Group
+rdns_names: []
+rtt_range: [57.937, 57.937]
+geo_locations: [United States]
+
+=== Domain: news.ycombinator.com ===
+scan_time: 1773271270.661143
+ipv4_addresses: [209.216.230.207]
+ipv6_addresses: []
+http_server: nginx
+insecure_http: true
+redirect_to_https: true
+hsts: true
+tls_versions: [TLSv1.2]
+root_ca: Internet Security Research Group
+rdns_names: []
+rtt_range: [17.913, 17.913]
+geo_locations: [United States]
+
+=== Domain: northwestern.edu ===
+scan_time: 1773271170.994051
+ipv4_addresses: [129.105.136.48]
+ipv6_addresses: []
+http_server: Apache
+insecure_http: true
+redirect_to_https: true
+hsts: false
+tls_versions: [TLSv1.0, TLSv1.1, TLSv1.2]
+root_ca: Comodo CA Limited
+rdns_names: []
+rtt_range: [58.592, 58.592]
+geo_locations: [Skokie, Illinois, United States]
+
+=== Domain: one.one.one.one ===
+scan_time: 1773271294.886486
+ipv4_addresses: [1.1.1.1, 1.0.0.1]
+ipv6_addresses: []
+http_server: cloudflare
+insecure_http: true
+redirect_to_https: true
+hsts: false
+tls_versions: [TLSv1.2, TLSv1.3]
+root_ca: SSL Corporation
+rdns_names: []
+rtt_range: [6.651, 6.844]
+geo_locations: []
+
+=== Domain: pinterest.com ===
+scan_time: 1773271119.966475
+ipv4_addresses: [151.101.64.84, 151.101.0.84, 151.101.128.84, 151.101.192.84]
+ipv6_addresses: []
+http_server: null
+insecure_http: true
+redirect_to_https: true
+hsts: true
+tls_versions: [TLSv1.2, TLSv1.3]
+root_ca: DigiCert Inc
+rdns_names: []
+rtt_range: [6.624, 10.109]
+geo_locations: [San Francisco, California, United States]
+
+=== Domain: reddit.com ===
+scan_time: 1773271274.5176141
+ipv4_addresses: [151.101.65.140, 151.101.1.140, 151.101.129.140, 151.101.193.140]
+ipv6_addresses: []
+http_server: snooserv
+insecure_http: true
+redirect_to_https: true
+hsts: true
+tls_versions: [TLSv1.2, TLSv1.3]
+root_ca: DigiCert Inc
+rdns_names: []
+rtt_range: [6.029, 9.028]
+geo_locations: [San Francisco, California, United States]
+
+=== Domain: rust-lang.org ===
+scan_time: 1773271303.706938
+ipv4_addresses: [185.199.110.153, 185.199.108.153, 185.199.109.153, 185.199.111.153]
+ipv6_addresses: []
+http_server: GitHub.com
+insecure_http: true
+redirect_to_https: true
+hsts: false
+tls_versions: [TLSv1.2, TLSv1.3]
+root_ca: Internet Security Research Group
+rdns_names: []
+rtt_range: [6.677, 7.389]
+geo_locations: [California, United States, San Francisco, California, United States]
+
+=== Domain: senlin.dev ===
+scan_time: 1773271178.337303
+ipv4_addresses: [185.199.111.153, 185.199.109.153, 185.199.108.153, 185.199.110.153]
+ipv6_addresses: []
+http_server: GitHub.com
+insecure_http: true
+redirect_to_https: true
+hsts: false
+tls_versions: [TLSv1.2, TLSv1.3]
+root_ca: Internet Security Research Group
+rdns_names: []
+rtt_range: [6.373, 10.193]
+geo_locations: [California, United States, San Francisco, California, United States]
+
+=== Domain: stackoverflow.com ===
+scan_time: 1773271300.274792
+ipv4_addresses: [198.252.206.1]
+ipv6_addresses: []
+http_server: cloudflare
+insecure_http: true
+redirect_to_https: true
+hsts: false
+tls_versions: [TLSv1.2, TLSv1.3]
+root_ca: Internet Security Research Group
+rdns_names: []
+rtt_range: [7.952, 7.952]
+geo_locations: [United States]
+
+=== Domain: stevetarzia.com ===
+scan_time: 1773271242.720245
+ipv4_addresses: [3.143.61.245]
+ipv6_addresses: []
+http_server: Apache/2.4.62 () OpenSSL/1.0.2k-fips PHP/5.4.16
+insecure_http: true
+redirect_to_https: true
+hsts: false
+tls_versions: [TLSv1.0, TLSv1.1, TLSv1.2]
+root_ca: Internet Security Research Group
+rdns_names: []
+rtt_range: [57.324, 57.324]
+geo_locations: [United States]
+
+=== Domain: tripadvisor.com ===
+scan_time: 1773271130.747199
+ipv4_addresses: [18.155.192.79, 18.155.192.31, 18.155.192.107, 18.155.192.112, 13.249.182.55, 13.249.182.44, 13.249.182.63, 13.249.182.79]
+ipv6_addresses: []
+http_server: DataDome
+insecure_http: true
+redirect_to_https: true
+hsts: false
+tls_versions: [TLSv1.2, TLSv1.3]
+root_ca: Starfield Technologies
+rdns_names: []
+rtt_range: [6.631, 15.785]
+geo_locations: [United States]
+
+=== Domain: uchicago.edu ===
+scan_time: 1773271230.394923
+ipv4_addresses: [3.215.148.80]
+ipv6_addresses: []
+http_server: null
+insecure_http: true
+redirect_to_https: true
+hsts: false
+tls_versions: [TLSv1.2, TLSv1.3]
+root_ca: Comodo CA Limited
+rdns_names: []
+rtt_range: [72.016, 72.016]
+geo_locations: [Ashburn, Virginia, United States]
+
+=== Domain: users.cs.northwestern.edu ===
+scan_time: 1773271225.152797
+ipv4_addresses: [129.105.44.20]
+ipv6_addresses: []
+http_server: Apache
+insecure_http: true
+redirect_to_https: true
+hsts: false
+tls_versions: [TLSv1.2]
+root_ca: Comodo CA Limited
+rdns_names: []
+rtt_range: [57.596, 57.596]
+geo_locations: [Chicago, Illinois, United States]
+
+=== Domain: walmart.com ===
+scan_time: 1773271160.918806
+ipv4_addresses: [23.63.208.178, 184.28.148.163, 23.199.20.183, 23.40.24.176]
+ipv6_addresses: []
+http_server: null
+insecure_http: true
+redirect_to_https: true
+hsts: true
+tls_versions: [TLSv1.2, TLSv1.3]
+root_ca: GlobalSign
+rdns_names: []
+rtt_range: [7.502, 13.192]
+geo_locations: [El Segundo, California, United States, San Jose, California, United States, Santa Clara, California, United States]
+
+=== Domain: yelp.com ===
+scan_time: 1773271082.15925
+ipv4_addresses: [146.75.92.116, 146.75.80.116, 151.101.40.116]
+ipv6_addresses: []
+http_server: envoy
+insecure_http: true
+redirect_to_https: true
+hsts: true
+tls_versions: [TLSv1.2, TLSv1.3]
+root_ca: DigiCert Inc
+rdns_names: []
+rtt_range: [6.426, 54.496]
+geo_locations: [Los Angeles, California, United States, Chicago, Illinois, United States, San Jose, California, United States]
+
+=== Domain: youtube.com ===
+scan_time: 1773271053.9510772
+ipv4_addresses: [142.251.46.238, 142.250.189.238, 142.250.191.78, 142.251.214.142, 142.251.32.46, 142.251.210.142]
+ipv6_addresses: []
+http_server: ESF
+insecure_http: true
+redirect_to_https: true
+hsts: true
+tls_versions: [TLSv1.0, TLSv1.1, TLSv1.2, TLSv1.3]
+root_ca: GlobalSign nv-sa
+rdns_names: []
+rtt_range: [6.324, 13.933]
+geo_locations: [United States]
+
+RTT Ranges From Fastest to Slowest
++------------------------------+------------+------------+
+|            domain            | min_rtt_ms | max_rtt_ms |
++==============================+============+============+
+| reddit.com                   | 6.029      | 9.028      |
+| youtube.com                  | 6.324      | 13.933     |
+| senlin.dev                   | 6.373      | 10.193     |
+| yelp.com                     | 6.426      | 54.496     |
+| ebpf.io                      | 6.572      | 7.495      |
+| lab.senlin.dev               | 6.602      | 7.650      |
+| pinterest.com                | 6.624      | 10.109     |
+| tripadvisor.com              | 6.631      | 15.785     |
+| one.one.one.one              | 6.651      | 6.844      |
+| rust-lang.org                | 6.677      | 7.389      |
+| acm.org                      | 6.883      | 7.786      |
+| instagram.com                | 6.917      | 14.365     |
+| fandom.com                   | 7.399      | 7.745      |
+| en.wikipedia.org             | 7.479      | 7.479      |
+| walmart.com                  | 7.502      | 13.192     |
+| stackoverflow.com            | 7.952      | 7.952      |
+| news.ycombinator.com         | 17.913     | 17.913     |
+| kellogg.northwestern.edu     | 23.238     | 24.441     |
+| stevetarzia.com              | 57.324     | 57.324     |
+| users.cs.northwestern.edu    | 57.596     | 57.596     |
+| networks.cs.northwestern.edu | 57.937     | 57.937     |
+| northwestern.edu             | 58.592     | 58.592     |
+| mccormick.northwestern.edu   | 63.555     | 63.555     |
+| kernel.org                   | 64.345     | 64.345     |
+| illinois.edu                 | 64.387     | 64.387     |
+| imdb.com                     | 67.322     | 76.665     |
+| amazon.com                   | 67.409     | 77.487     |
+| uchicago.edu                 | 72.016     | 72.016     |
+| lwn.net                      | 72.655     | 72.655     |
+| cra.org                      | 73.858     | 73.858     |
+| ieee.org                     | 84.120     | 84.120     |
++------------------------------+------------+------------+
+
+Root CA Popularity
++----------------------------------+-------+
+|             root_ca              | count |
++==================================+=======+
+| Internet Security Research Group | 10    |
+| DigiCert Inc                     | 6     |
+| Comodo CA Limited                | 5     |
+| GlobalSign nv-sa                 | 4     |
+| GlobalSign                       | 2     |
+| Starfield Technologies           | 2     |
+| VeriSign                         | 1     |
+| SSL Corporation                  | 1     |
++----------------------------------+-------+
+
+Web Server Popularity
++-------------------------------------------------+-------+
+|                   http_server                   | count |
++=================================================+=======+
+| cloudflare                                      | 6     |
+| nginx                                           | 2     |
+| Apache                                          | 2     |
+| GitHub.com                                      | 2     |
+| Server                                          | 1     |
+| Pagely-ARES/1.22.2                              | 1     |
+| mw-web.codfw.main-56bbd4b499-8zwtn              | 1     |
+| nginx/1.28.1                                    | 1     |
+| CloudFront                                      | 1     |
+| Apache/2.4.62 (CentOS Stream) OpenSSL/3.5.5     | 1     |
+| Apache/2.4.41 (Ubuntu)                          | 1     |
+| Caddy                                           | 1     |
+| snooserv                                        | 1     |
+| Apache/2.4.62 () OpenSSL/1.0.2k-fips PHP/5.4.16 | 1     |
+| DataDome                                        | 1     |
+| envoy                                           | 1     |
+| ESF                                             | 1     |
++-------------------------------------------------+-------+
+
+TLS and Feature Support
++----------------+-----------------+
+|    feature     |     percent     |
++================+=================+
+| SSLv2          | 0.00% (0/31)    |
+| SSLv3          | 0.00% (0/31)    |
+| TLSv1.0        | 25.81% (8/31)   |
+| TLSv1.1        | 29.03% (9/31)   |
+| TLSv1.2        | 100.00% (31/31) |
+| TLSv1.3        | 87.10% (27/31)  |
+| plain http     | 100.00% (31/31) |
+| https redirect | 93.55% (29/31)  |
+| hsts           | 45.16% (14/31)  |
+| ipv6           | 0.00% (0/31)    |
++----------------+-----------------+

@@ -1,0 +1,35 @@
+{
+    "youtube.com": {
+        "geo_locations": [
+            "United States",
+            "San Jose, California, United States"
+        ],
+        "hsts": true,
+        "http_server": "ESF",
+        "insecure_http": true,
+        "ipv4_addresses": [
+            "142.251.46.174",
+            "142.251.214.142",
+            "142.250.191.78",
+            "142.250.189.174",
+            "142.250.189.206",
+            "142.251.32.46",
+            "146.112.61.104"
+        ],
+        "ipv6_addresses": [],
+        "rdns_names": [],
+        "redirect_to_https": true,
+        "root_ca": "GlobalSign nv-sa",
+        "rtt_range": [
+            4.65,
+            9.917
+        ],
+        "scan_time": 1773193962.7711291,
+        "tls_versions": [
+            "TLSv1.0",
+            "TLSv1.1",
+            "TLSv1.2",
+            "TLSv1.3"
+        ]
+    }
+}
